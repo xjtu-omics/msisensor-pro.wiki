@@ -2,6 +2,34 @@ Welcome to the MSIsensor-pro wiki!
 
 ## General introduction
 
+
+
+## Usage:
+
+        msisensor-pro <command> [options]
+
+
+## commands:
+
+         scan scan the reference genome to get microsatellites information (from msisensor)
+
+	 baseline build baseline for tumor only detection
+
+	 msi evaluate MSI using paired tumor-normal sequencing data (from msisensor)
+
+	 pro evaluate MSI using single (tumor) sample sequencing data 
+
+
+
+
+
+#### commands:
+
+scan            scan homopolymers and miscrosatelites
+    msi             msi scoring
+
+
+
 ## Best Practices
 ### (a) For tumor only samples:
 
@@ -23,6 +51,8 @@ Welcome to the MSIsensor-pro wiki!
 	    msisensor-pro msi -d /path/to/reference.site -n /path/to/case1_normal_sorted.bam -t /path/to/case1_tumor_sorted.bam -o /path/to/output
 
 
+
+
  
 
 
@@ -30,7 +60,7 @@ Welcome to the MSIsensor-pro wiki!
 
 
 
-## Key commands:
+
 
 
 
