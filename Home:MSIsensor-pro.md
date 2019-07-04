@@ -6,7 +6,7 @@ Welcome to the MSIsensor-pro wiki!
 
 ## Usage:
 
-        msisensor-pro <command> [options]
+    `msisensor-pro <command> [options]`
 
 
 ## commands:
