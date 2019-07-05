@@ -1,28 +1,38 @@
-## How to install MSIsensor-pro
-
-### Install from source code
+# Install using  bioconda 
 
 
-**Install the dependencies(zlib1g-dev libncurses5-dev libncursesw5-dev)**
+      conda install msisensor-pro
 
 
-You may already have these prerequisite packages. If not, you need to run the following code to finish it.
 
-For Debian or Ubuntu:
+# Install from source code
+
+## Install the dependencies
+   If you want to make MSIsensor-pro by yourself, you need dependent packages including zlib, ncurses and nurses-dev. You may already have these prerequisite packages. If not, you need to run the following code to finish it.
+
+* For Debian or Ubuntu:
 
      sudo apt-get install zlib1g-dev libncurses5-dev libncursesw5-dev
 
-For Fedora, CentOS or RHEL
+* For Fedora, CentOS or RHEL
 
      sudo yum install zlib-devel ncurses-devel ncurses
 
-**Build MSIsensor-pro from source code**
+## Build MSIsensor-pro from source code**
+* colne the repository from our github
 
-     git clone https://github.com/xjtu-omics/MSIsensor-pro
-     cd MSIsensor-pro
-     make
+      git clone https://github.com/xjtu-omics/MSIsensor-pro
 
-     sudo mv msisensor /usr/local/bin/
+* make 
+
+      cd MSIsensor-pro
+      make
+ 
+* install
+
+      sudo mv msisensor /usr/local/bin/
+
+
 
 
 
