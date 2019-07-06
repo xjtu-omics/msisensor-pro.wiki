@@ -66,17 +66,13 @@ MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If yo
 
 	   evaluate MSI using paired tumor-normal sequencing data
 
-* ** pro**
+* **pro**
 
 	   evaluate MSI using single (tumor) sample sequencing data 
 
-See more detail in the [Key Commands](https://github.com/xjtu-omics/msisensor-pro/wiki/Key-Commands) page and Best [Practices page](https://github.com/xjtu-omics/msisensor-pro/wiki/Best-Practices)
-
-
-
-
+See more detail in the [Key Commands](https://github.com/xjtu-omics/msisensor-pro/wiki/Key-Commands) page and [Best Practices](https://github.com/xjtu-omics/msisensor-pro/wiki/Best-Practices) page.
 
 # Files  format
 
-  see detail in the **[file format]()** page
+  see detail in the **[file format](https://github.com/xjtu-omics/msisensor-pro/wiki/Files-format)** page
 ## 
