@@ -48,6 +48,30 @@ MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If yo
 
 # How to use MSI ? 
 
+### Usage:   
+   
+      msisensor-pro <command> [options]
+
+### Key Commands:
+
+* **scan**
+	  
+      scan the reference genome to get microsatellites information
+
+* **baseline**
+
+	   build baseline for tumor only detection
+
+* **msi**
+
+	   evaluate MSI using paired tumor-normal sequencing data
+
+* ** pro**
+
+	   evaluate MSI using single (tumor) sample sequencing data 
+
+See more detail in the [Key Commands](https://github.com/xjtu-omics/msisensor-pro/wiki/Key-Commands) page and Best [Practices page](https://github.com/xjtu-omics/msisensor-pro/wiki/Best-Practices)
+
 
 
 
