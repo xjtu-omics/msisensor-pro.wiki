@@ -7,19 +7,50 @@ MSIsensor-pro is an updated version of [msisensor](https://github.com/ding-lab/m
 
 # Scopes of MSIsensor-pro
 
-MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If you have normal-tumor paired DNA sequences, you can use msisensor to score MSI status (msi module in msisensor-pro).  
+MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If you have normal-tumor paired DNA sequences, you can use _**msi**_ (inherited from msisensor) module to score MSI status. If you only have tumor sample, you can use _**pro**_ module to do it.
 
 # How to install MSIsensor-pro?
 
-*  ###  [ Install using bioconda ](https://github.com/xjtu-omics/MSIsensor-pro/wiki/How-to-install-MSIsensor-pro#install-using--bioconda)
+##  [ Install using bioconda ](https://github.com/xjtu-omics/MSIsensor-pro/wiki/How-to-install-MSIsensor-pro#install-using--bioconda)
 
-*  ###  [ Install from source code ](https://github.com/xjtu-omics/MSIsensor-pro/wiki/How-to-install-MSIsensor-pro#install-from-source-code)
+     conda install msisensor-pro
+
+
+## [ Install from source code ](https://github.com/xjtu-omics/MSIsensor-pro/wiki/How-to-install-MSIsensor-pro#install-from-source-code)
+
+#### Install the dependencies
+   If you want to make MSIsensor-pro by yourself, you need dependent packages including zlib, ncurses and nurses-dev. You may already have these prerequisite packages. If not, you need to run the following code to finish it.
+
+* For Debian or Ubuntu:
+
+     sudo apt-get install zlib1g-dev libncurses5-dev libncursesw5-dev
+
+* For Fedora, CentOS or RHEL
+
+     sudo yum install zlib-devel ncurses-devel ncurses
+
+#### Build MSIsensor-pro from source code
+* colne the repository from our github
+
+      git clone https://github.com/xjtu-omics/MSIsensor-pro
+
+* make 
+
+      cd MSIsensor-pro
+      make
+ 
+* install
+
+      sudo mv msisensor /usr/local/bin/
+
 
  
 
 # How to use MSI ? 
 
-use 
+
+
+
 
 # Files  format
 
