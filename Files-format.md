@@ -34,7 +34,7 @@ configure file is needed in baseline module, the first column is the sample name
 
 
 
-## **5.Output file**
+## **5. Output file**
 The output file of msi and pro module contain all detected microsatellites , the unstable(somatic) microsatellites and the MSI score.
 
 **Example:** 
