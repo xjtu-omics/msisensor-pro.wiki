@@ -25,12 +25,12 @@
 
 * make 
 
-      cd MSIsensor-pro
+      cd msisensor-pro
       make
  
 * install
 
-      sudo mv msisensor /usr/local/bin/
+      sudo mv msisensor-pro /usr/local/bin/
 
 
 
