@@ -13,7 +13,8 @@ MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If yo
 
 ##  [ Install using bioconda ](https://github.com/xjtu-omics/msisensor-pro/wiki/How-to-install-MSIsensor-pro#install-using--bioconda)
 
-     conda install msisensor-pro
+     
+     please wait...
 
 
 ## [ Install from source code ](https://github.com/xjtu-omics/msisensor-pro/wiki/How-to-install-MSIsensor-pro#install-from-source-code)
