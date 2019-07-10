@@ -1,7 +1,7 @@
 # Install using  bioconda 
 
 
-      please wait ...
+      conda install msisensor-pro
 
 
 
