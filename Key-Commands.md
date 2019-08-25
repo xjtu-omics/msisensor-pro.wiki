@@ -83,7 +83,7 @@
        -o   <string>   output prefix
 
        -e   <string>   bed file, optional
-       -i   <double>   minimal msihunter threshold for instable sites detection (just for tumor only data), default=0.1
+       -i   <double>   minimal threshold for instable sites detection (just for tumor only data), default=0.1
        -c   <int>      coverage threshold for msi analysis, WXS: 20; WGS: 15, default=20
        -r   <string>   choose one region, format: 1:10000000-20000000
        -p   <int>      minimal homopolymer size for distribution analysis, default=10
