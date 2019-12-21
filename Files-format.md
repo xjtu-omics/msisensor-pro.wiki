@@ -1,6 +1,6 @@
 ## **1. Reference file**
 
-Reference file is needed in the **_scan_** module, and the version and contig name of reference you used should be in accordance with your bam files. And the reference should be save as uncompressed fastq (fq) format.
+Reference file is needed in the **_scan_** module, and the version and contig name of reference you used should be in accordance with your bam files. And the reference should be save as uncompressed fasta (fa) format.
 
 ## **2. microsatellite file**
 
@@ -8,13 +8,14 @@ Microsatellite file is need in all module of MSIsesnsor-pro,it contain the chrom
 
 **Example:**
 
-      chromosome   location  left_flank_bases  repeat_times  repeat_unit_bases  right_flank_bases    covReads     threshold   supportSamples
-      chr1    3633298    1     3    1    2       4     T     AAAAG   AAACA   0.007418   31
-      chr1    3780974    1     0    11   221     321   A     ATCTC   CCAAC   0.080981   30
-      chr1    3784993    1     0    13   885     758   A     TCTCC   GTTCG   0.007576   18
-      chr1    3836468    1     3    24   342     80    T     CCCCG   ACCAA   0.061750   19
-      chr1    3872414    1     0    13   834     545   A     TCAAG   GAGAC   0.02842    28
-      chr1    4712522    3     20   7    662     421   CCA   GGCCG   CGGCC   0.024391   3
+
+|chromosome|      location |       repeat_unit_length   |   repeat_unit_binary|      repeat_times    |left_flank_binary     |  right_flank_binary  |    repeat_unit_bases       |left_flank_bases   |     right_flank_bases|threshold|      supportSamples|
+ | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |---- |---- |---- |---- |
+ |chr1 |   3780974  |  1 |    0   | 11  | 221|     321  | A    | ATCTC |  CCAAC |  0.080981|   30|
+ | chr1  |  3784993  |  1  |   0  |  13 |  885   |  758 |  A   |  TCTCC |  GTTCG |  0.007576 |  18|
+ |chr1  |  3836468  | 1  |   3   | 24 |  342   |  80  |  T   |  CCCCG  | ACCAA |  0.061750  | 19|
+ |chr1   | 3872414 |   1   |  0  |  13 |  834  |   545 |  A |    TCAAG |  GAGAC |  0.02842 |   28|
+ |chr1   | 4712522   | 3   | 20  | 7 |   662  |   421 |  CCA|   GGCCG  | CGGCC | 0.024391 |  3|
 
 **Note:** 
 
