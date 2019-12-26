@@ -25,7 +25,7 @@
 
 * make 
 
-      cd msisensor-pro
+      cd msisensor-pro/cpp
       make
  
 * install
