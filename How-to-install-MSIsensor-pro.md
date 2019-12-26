@@ -18,7 +18,7 @@
 
       sudo yum install zlib-devel ncurses-devel ncurses
 
-## Build MSIsensor-pro from source code**
+## Build MSIsensor-pro from source code
 * colne the repository from our github
 
       git clone https://github.com/xjtu-omics/msisensor-pro
