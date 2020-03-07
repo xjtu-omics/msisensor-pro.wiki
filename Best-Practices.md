@@ -15,7 +15,7 @@ _**2. baseline : build baseline for tumor only detection**_
 
           msisensor-pro baseline -d /path/to/reference.list -i /path/to/configure.txt -o /path/to/baseline/directory
 
-This module builds baseline for the input microsatellites (-d) from the _**scan**_ module output or our github. You also need to offer some normal sample sequence data (-i) from the sample sequencing center or platform and the output directory (-o).
+This module builds baseline for the input microsatellites (-d) from the _**scan**_ module output or our github. You also need to offer some normal sample sequence data (-i，click [here](https://github.com/xjtu-omics/msisensor-pro/wiki/Files-format#4-configure-file-of-baseline-module) for more detail about configure file) from the sample sequencing center or platform and the output directory (-o).
 
 _**3. pro : evaluate MSI using single (tumor) sample sequencing data**_
 
