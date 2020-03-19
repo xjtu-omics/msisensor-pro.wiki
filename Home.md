@@ -37,7 +37,7 @@ MSIsensor-pro can evaluate MSI with next generation sequencing (NGS) data. If yo
 
 * make 
 
-      cd msisensor-pro
+      cd msisensor-pro/cpp
       make
  
 * install
