@@ -1,1 +1,2 @@
-under construction 
+### 1. What is the cut-off value should I use to determine MSI?
+In MSIsensor-pro, we did not provide a cut-off, because the cut-off will be different for different sequencing panel. If you want to use MSIsensor-pro in a new panel for only tumor sample MSI detection, please use the msi status from msisensor or gold standard as true value to obtain a cut-off suit for your panel. By the way, it seems that MSI is a continuous value, and you can just use msi score for you research.
