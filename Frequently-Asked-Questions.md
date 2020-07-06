@@ -3,3 +3,7 @@ In MSIsensor-pro, we did not provide a cut-off, because the cut-off will be diff
 
 ### 2. How many normal or MSI-negative samples should I use to build baseline? 
 You can use at least 20 normal samples form the same sequencer to build the baselines. If you build baseline with less than 20 test samples, we cannot guarantee the accuracy of MSI calling.
+
+### 3. Could MSIsensor-pro be used for MSI calling with RNA-seq data. 
+
+Yes, but we do not have an evaluation of MSI calling with RNA-seq data.
