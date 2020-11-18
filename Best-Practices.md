@@ -38,7 +38,7 @@ _**2. msi : evaluate MSI using paired tumor-normal sequencing data**_
 
           msisensor-pro msi -d /path/to/reference.site -n /path/to/case1_normal_sorted.bam -t /path/to/case1_tumor_sorted.bam -o /path/to/output
 
-This module scores the MSI using the tumor-normal paired sequeuence data. You need to offer the microsatellites (-d) from the _**scan**_ module or out github (GRCh38.d1.vd1 ), the aligned sequencing file (-t ,-o ) and the output prefix (-o).
+This module scores the MSI using the tumor-normal paired sequeuence data. You need to offer the microsatellites (-d) from the _**scan**_ module or our github (GRCh38.d1.vd1 ), the aligned sequencing file (-t ,-o ) and the output prefix (-o).
 
 
 
