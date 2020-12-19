@@ -12,9 +12,9 @@ You will get 4 output files when you run msi command.
 
 **Example:** 
 
-     | Total_Number_of_Sites | Number_of_Somatic_Sites | % |
-     | ---- | ---- | ---- | 
-     | 78 | 1 | 1.28 |
+| Total_Number_of_Sites | Number_of_Somatic_Sites | % |
+| ---- | ---- | ---- | 
+| 78 | 1 | 1.28 |
 
 
 
