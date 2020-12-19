@@ -34,11 +34,3 @@ configure file is needed in baseline module, the first column is the sample name
     case3   /path/to/normal/case3_sorted.bam
 
 
-
-## **5. Output file**
-The output file of msi and pro module contain all detected microsatellites , the unstable(somatic) microsatellites and the MSI score.
-
-**Example:** 
-
-     Total_Number_of_Sites   Number_of_Somatic_Sites %
-     78      1       1.28
