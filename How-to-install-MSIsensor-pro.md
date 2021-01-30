@@ -11,6 +11,11 @@
       conda install msisensor-pro
 
 
+# Install Using Docker
+
+       docker pull pengjia1110/msisensor-pro   
+       docker run pengjia1110/msisensor-pro msisensor-pro
+
 
 # Install from source code
 
