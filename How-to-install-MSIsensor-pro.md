@@ -24,12 +24,12 @@
 
 * For Debian or Ubuntu:
 
-      sudo apt-get install zlib1g-dev libncurses5-dev libncursesw5-dev
-
+      sudo apt-get install libbz2-dev zlib1g-dev libcurl4-openssl-dev libncurses5-dev libncursesw5-dev
+  
 * For Fedora, CentOS or RHEL
 
-      sudo yum install zlib-devel ncurses-devel ncurses
-
+      sudo yum install bzip2-devel xz-devel zlib-devel ncurses-devel ncurses
+ 
 ## Build MSIsensor-pro from source code
 * colne the repository from our github
 
@@ -37,12 +37,12 @@
 
 * make 
 
-      cd msisensor-pro/cpp
-      make
+      cd msisensor-pro
+      ./INSTALL
  
 * install
 
-      sudo mv msisensor-pro /usr/local/bin/
+      sudo mv cpp/msisensor-pro /usr/local/bin/
 
 
 
