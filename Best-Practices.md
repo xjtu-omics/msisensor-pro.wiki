@@ -21,7 +21,7 @@ _**3. pro : evaluate MSI using single (tumor) sample sequencing data**_
 
           msisensor-pro pro -d /path/to/baseline/directory/reference_baseline.list -t /path/to/tumor/case1_sorted.bam -o /path/to/output
 
-This module scores the MSI using the tumor only sequence data. You need to offer the microsatellites with baseline (-d) from the _**baseline**_ module or out github (GRCh38.d1.vd1 ), the aligned sequencing file (-t) and the output prefix (-o).
+This module scores the MSI using the tumor only sequence data. You need to offer the microsatellites with baseline (-d) from the _**baseline**_ module or our github (GRCh38.d1.vd1 ), the aligned sequencing file (-t) and the output prefix (-o).
 
 
 ###    (b) For tumor-normal paired samples:
