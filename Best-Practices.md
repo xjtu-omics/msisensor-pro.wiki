@@ -6,7 +6,7 @@ _**1. scan : scan the reference genome to get microsatellites information**_
           msisensor-pro scan -d /path/to/reference.fa -o /path/to/reference.list
 
 
-This module scans the reference genome to get microsatellites information. You need to input (-d) a reference file (*.fa or *.fasta), and you will get a microsatellites file (-o) for following analysis. If you use GRCh38.d1.vd1 , you can download the file on out [github](https://github.com/xjtu-omics/MSIsensor-pro) directly. 
+This module scans the reference genome to get microsatellites information. You need to input (-d) a reference file (*.fa or *.fasta), and you will get a microsatellites file (-o) for following analysis. 
 
 
 
