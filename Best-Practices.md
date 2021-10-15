@@ -21,7 +21,7 @@ _**3. pro : evaluate MSI using single (tumor) sample sequencing data**_
 
           msisensor-pro pro -d /path/to/baseline/directory/reference_baseline.list -t /path/to/tumor/case1_sorted.bam -o /path/to/output
 
-This module scores the MSI using the tumor only sequence data. You need to offer the microsatellites with baseline (-d) from the _**baseline**_ module or our github (GRCh38.d1.vd1 ), the aligned sequencing file (-t) and the output prefix (-o).
+This module scores the MSI using the tumor only sequence data. You need to offer the microsatellites with baseline (-d) from the _**baseline**_ module, the aligned sequencing file (-t) and the output prefix (-o).
 
 
 ###    (b) For tumor-normal paired samples:
@@ -31,7 +31,7 @@ _**1. scan : scan the reference genome to get microsatellites information**_
 
           msisensor-pro scan -d /path/to/reference.fa -o /path/to/reference.site
 
-This module scans the reference genome to get microsatellites information. You need to input (-d) a reference file (*.fa or *.fasta), and you will get a microsatellites file (-o) for following analysis. If you use GRCh38.d1.vd1 , you can download the file on out [github](https://github.com/xjtu-omics/MSIsensor-pro) directly. 
+This module scans the reference genome to get microsatellites information. You need to input (-d) a reference file (*.fa or *.fasta), and you will get a microsatellites file (-o) for following analysis. 
 
 _**2. msi : evaluate MSI using paired tumor-normal sequencing data**_
 	    
